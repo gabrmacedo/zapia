@@ -1,3 +1,53 @@
+# 🚀 ZapIA
+
+ZapIA é um SaaS que transforma o WhatsApp em um Funcionário Virtual com Inteligência Artificial.
+
+## 🎯 Objetivo
+
+Ajudar empresas a atender clientes automaticamente, realizar agendamentos, enviar orçamentos e acompanhar vendas pelo WhatsApp.
+
+## 🛠️ Tecnologias
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase (em breve)
+
+## 📌 Funcionalidades planejadas
+
+- Login
+- Cadastro
+- Recuperação de senha
+- Dashboard
+- CRM
+- Agenda
+- Funcionário Virtual
+- Integração com WhatsApp
+- Inteligência Artificial
+
+## 👨‍💻 Desenvolvedor
+
+Gabriel Macedo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
